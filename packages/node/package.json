@@ -43,11 +43,11 @@
     "fork-ts-checker-webpack-plugin": "0.4.9",
     "license-webpack-plugin": "^1.4.0",
     "source-map-support": "0.5.12",
-    "tree-kill": "1.2.1",
+    "tree-kill": "1.2.2",
     "ts-loader": "5.3.1",
     "tsconfig-paths-webpack-plugin": "3.2.0",
     "webpack": "4.29.0",
-    "webpack-dev-server": "3.1.14",
+    "webpack-dev-server": "5.2.4",
     "webpack-node-externals": "1.7.2"
   }
 }
