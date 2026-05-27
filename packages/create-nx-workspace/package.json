@@ -28,7 +28,7 @@
   "homepage": "https://nx.dev",
   "dependencies": {
     "@nrwl/workspace": "*",
-    "tmp": "0.0.33",
+    "tmp": "0.2.6",
     "yargs-parser": "10.0.0",
     "yargs": "^11.0.0",
     "inquirer": "^6.3.1"

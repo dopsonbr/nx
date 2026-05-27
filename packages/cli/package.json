@@ -27,7 +27,7 @@
   },
   "homepage": "https://nx.dev",
   "dependencies": {
-    "tmp": "0.0.33",
+    "tmp": "0.2.6",
     "yargs-parser": "10.0.0",
     "yargs": "^11.0.0",
     "@nrwl/tao": "*"
