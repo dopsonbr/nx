@@ -43,7 +43,7 @@
     "rxjs": "6.3.3",
     "semver": "5.4.1",
     "strip-json-comments": "2.0.1",
-    "tmp": "0.0.33",
+    "tmp": "0.2.6",
     "viz.js": "^1.8.1",
     "yargs-parser": "10.0.0",
     "yargs": "^11.0.0",
